@@ -7,15 +7,15 @@ v1-1.0 tag 是一个快速使用的tag，这个tag的主要特点是只需要安
 
 运行指导：https://github.com/Hopetree/izone/wiki/v1-1.0
 
-### v2 分支
-v2 分支是一个类生产环境分支，这个分支的特点是需要依赖MySQL和Redis两个数据库，所以需要自行先安装并运行这2个数据库，然后配置数据库的一些参数再运行。
+### v2-1.0 tag
+v2-1.0 tag是一个类生产环境tag，这个tag的特点是需要依赖MySQL和Redis两个数据库，所以需要自行先安装并运行这2个数据库，然后配置数据库的一些参数再运行。
 
-运行指导：https://github.com/Hopetree/izone/wiki/v2
+运行指导：https://github.com/Hopetree/izone/wiki/v2-1.0
 
-### dev 分支
-dev 分支是一个容器化运行分支，这个分支与 v2 分支最大的区别是使用了很多的环境变量作为配置参数，这个改动也是为了更好的与容器化部署结合。
+### master 分支
+master 分支是一个容器化运行分支，这个分支与 v2 分支最大的区别是使用了很多的环境变量作为配置参数，这个改动也是为了更好的与容器化部署结合。
 
-运行指导：https://github.com/Hopetree/izone/wiki/dev
+运行指导：https://github.com/Hopetree/izone/wiki/mater
 
 ### 其他分支
 其他分支可能是作者自己使用的一些针对自己的需求进行改动的分支，会增加一些个性化设置，这些个性化设置可能需要一些其他的设置才能正常运行，所以不建议拉取使用。
