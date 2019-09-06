@@ -15,7 +15,7 @@ v2-1.0 tag是一个类生产环境tag，这个tag的特点是需要依赖MySQL�
 ### master 分支
 master 分支是一个容器化运行分支，这个分支与 v2 分支最大的区别是使用了很多的环境变量作为配置参数，这个改动也是为了更好的与容器化部署结合。
 
-运行指导：https://github.com/Hopetree/izone-docker
+运行指导：https://github.com/Hopetree/izone-docker/wiki/deploy
 
 ### 其他分支
 其他分支可能是作者自己使用的一些针对自己的需求进行改动的分支，会增加一些个性化设置，这些个性化设置可能需要一些其他的设置才能正常运行，所以不建议拉取使用。
