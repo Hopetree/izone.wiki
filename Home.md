@@ -1,5 +1,7 @@
 # izone 个人博客运行指导
 
+⚠️ 如果使用最新分支，请参考我博客这篇文章，文章持续更新，适用于最新master分支：https://tendcode.com/subject/article/izone-install-docs/
+
 ## 分支及tag介绍
 首先，每个分支和tag的主要功能都是一样的，只是为了方便不同的使用或者部署方式而做了一些不同的改动，所以需要根据自己的需求选择合适的分支或tag。
 ### v1-1.0 tag
